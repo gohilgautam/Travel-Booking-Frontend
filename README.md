@@ -68,8 +68,8 @@
     <td align="center"><strong>Forgot Password</strong></td>
   </tr>
   <tr>
-    <td><img src="./Screenshot/Otp-Verification-Page.png" alt="OTP Verification" /></td>
-    <td><img src="./Screenshot/Forget-Password-Page.png" alt="Forgot Password" /></td>
+    <!-- <td><img src="./Screenshot/Otp-Verification-Page.png" alt="OTP Verification" /></td>
+    <td><img src="./Screenshot/Forget-Password-Page.png" alt="Forgot Password" /></td> -->
   </tr>
 </table>
 
@@ -83,8 +83,8 @@
     <td align="center"><strong>User Dashboard</strong></td>
   </tr>
   <tr>
-    <td><img src="./Screenshot/Dashboard-Page(Admin).png" alt="Admin Dashboard" /></td>
-    <td><img src="./Screenshot/Dashboard-Page(User).png" alt="User Dashboard" /></td>
+    <!-- <td><img src="./Screenshot/Dashboard-Page(Admin).png" alt="Admin Dashboard" /></td>
+    <td><img src="./Screenshot/Dashboard-Page(User).png" alt="User Dashboard" /></td> -->
   </tr>
 </table>
 
@@ -98,16 +98,16 @@
     <td align="center"><strong>Booking Page</strong></td>
   </tr>
   <tr>
-    <td><img src="./Screenshot/Category-Page.png" alt="Category Page" /></td>
-    <td><img src="./Screenshot/Booking-Page.png" alt="Booking Page" /></td>
+    <!-- <td><img src="./Screenshot/Category-Page.png" alt="Category Page" /></td>
+    <td><img src="./Screenshot/Booking-Page.png" alt="Booking Page" /></td> -->
   </tr>
   <tr>
     <td align="center"><strong>User Booking View</strong></td>
     <td align="center"><strong>Reviews Page</strong></td>
   </tr>
   <tr>
-    <td><img src="./Screenshot/Booking-Page(user).png" alt="User Booking Page" /></td>
-    <td><img src="./Screenshot/Review-Page.png" alt="Reviews Page" /></td>
+    <!-- <td><img src="./Screenshot/Booking-Page(user).png" alt="User Booking Page" /></td>
+    <td><img src="./Screenshot/Review-Page.png" alt="Reviews Page" /></td> -->
   </tr>
 </table>
 
@@ -121,8 +121,8 @@
     <td align="center"><strong>Booking Confirmation Email</strong></td>
   </tr>
   <tr>
-    <td align="center"><img src="./Screenshot/Mail otp.png" alt="OTP Email" width="380px" /></td>
-    <td align="center"><img src="./Screenshot/Conformation mail.png" alt="Booking Confirmation Email" width="380px" /></td>
+    <!-- <td align="center"><img src="./Screenshot/Mail otp.png" alt="OTP Email" width="380px" /></td>
+    <td align="center"><img src="./Screenshot/Conformation mail.png" alt="Booking Confirmation Email" width="380px" /></td> -->
   </tr>
 </table>
 
