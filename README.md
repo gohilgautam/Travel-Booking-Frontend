@@ -4,13 +4,13 @@
   <img src="./Screenshot/Dashboard-Page(User).png" alt="Travelora User Dashboard" width="100%" />
 </p>
 
-<!-- <p align="center">
+ <p align="center">
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
   <img src="https://img.shields.io/badge/Redux_Toolkit-2-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
   <img src="https://img.shields.io/badge/Framer_Motion-12-E88F00?style=for-the-badge&logo=framer&logoColor=white" />
-</p> -->
+</p> 
 
 <p align="center">
   A state-of-the-art, full-stack travel booking web application with a premium
